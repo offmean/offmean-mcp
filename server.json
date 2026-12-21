@@ -4,6 +4,10 @@
   "title": "Offmean Anti-Hivemind & C-K Ideation MCP",
   "description": "Anti-Hivemind ideation MCP: 2-lab Slop-Meter, 10-domain C-K collider & web market stress-tests.",
   "websiteUrl": "https://offmean.com",
+  "repository": {
+    "url": "https://github.com/offmean/offmean-mcp",
+    "source": "github"
+  },
   "version": "1.1.0",
   "remotes": [
     {
