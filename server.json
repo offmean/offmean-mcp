@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.offmean/offmean-mcp",
+  "title": "Offmean Anti-Hivemind & C-K Ideation MCP",
+  "description": "Anti-Hivemind ideation MCP: 2-lab Slop-Meter, 10-domain C-K collider & web market stress-tests.",
+  "websiteUrl": "https://offmean.com",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.offmean.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for discovery and free rate-capped checks; required (`Bearer off_live_...`) for paid tools. Create a scoped key with daily spend cap at https://offmean.com/app.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
